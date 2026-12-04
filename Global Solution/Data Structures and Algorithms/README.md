@@ -11,7 +11,7 @@
 ![FIAP](https://img.shields.io/badge/FIAP-Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-ED145B)
 
 [📄 Relatório Técnico](./Relat%C3%B3rio%20T%C3%A9cnico%20%E2%80%94%20ConectaUrb.pdf) ·
-[🔀 Diagrama de Atividades](./Diagrama%20atividades%20%E2%80%94%20%20ConectaUrb.pdf) ·
+[🔀 Diagrama de Atividades](https://github.com/thvdora/fiap-labs-2026/tree/5402fb686c8de5b47270a91de2f87d14ea0c246f/Global%20Solution/Data%20Structures%20and%20Algorithms/Diagramas) ·
 [🎬 Vídeo Pitch](https://conectaurb-city-story.lovable.app/#projeto)
 
 </div>
