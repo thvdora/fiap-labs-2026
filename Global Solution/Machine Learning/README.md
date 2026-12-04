@@ -181,22 +181,3 @@ Machine Learning/
 ```
 
 ---
-
-## ⚠️ Limitações
-
-- Foi usado o preço `Close` **sem ajuste** para desdobramentos de ações (*splits*).
-- Os períodos das empresas **não foram padronizados**: cada uma usa todo o histórico disponível.
-- Os preços estão em escalas diferentes, então a distribuição consolidada mistura as cinco séries.
-- Os indicadores descrevem o passado e **não** indicam retorno futuro nem recomendação de investimento.
-
-**Próximos passos:** detectar valores extremos, gráficos por empresa e análise de retornos percentuais e volatilidade.
-
----
-
-## 👩‍💻 Autoria
-
-| | |
-|---|---|
-| **Aluna** | Isadora Soares Couto — RM 576852 |
-| **Curso** | Ciência da Computação — FIAP |
-| **GitHub** | [@thvdora](https://github.com/thvdora) |
