@@ -12,7 +12,7 @@
 
 [📄 Relatório Técnico](./Relat%C3%B3rio%20T%C3%A9cnico%20%E2%80%94%20ConectaUrb.pdf) ·
 [🔀 Diagrama de Atividades](./Diagrama%20atividades%20%E2%80%94%20%20ConectaUrb.pdf) ·
-[🎬 Vídeo Pitch](./V%C3%ADdeo_Pitch.mp4)
+[🎬 Vídeo Pitch](https://conectaurb-city-story.lovable.app/#projeto)
 
 </div>
 
