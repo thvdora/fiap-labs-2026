@@ -70,7 +70,6 @@ As tecnologias utilizadas variam conforme a disciplina e o projeto. Entre as que
 | Área | Tecnologias e ferramentas |
 |---|---|
 | **Linguagens** | Python · C++ |
-| **Banco de dados** | SQL · NoSQL |
 | **Inteligência Artificial** | Machine Learning · Engenharia de Prompts |
 | **Cloud** | Amazon Web Services (AWS) |
 | **Desenvolvimento** | Git · GitHub · VS Code |
