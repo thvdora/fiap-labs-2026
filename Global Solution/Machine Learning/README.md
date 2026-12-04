@@ -67,11 +67,11 @@ flowchart LR
 
 ### Preço de fechamento ao longo do tempo
 
-![Preços de fechamento FAANG](./img/grafico_close.png)
+![Preços de fechamento FAANG](./Machine%20Learning/img/grafico_close.png)
 
 ### Distribuição do volume negociado
 
-![Histograma do volume](./img/histograma_volume.png)
+![Histograma do volume](./Machine%20Learning/img/histograma_volume.png)
 
 > 96,18% dos pregões ficaram abaixo de ~742 milhões de ações. Poucos pregões extremos (a maioria da Apple) formam a cauda longa à direita.
 
