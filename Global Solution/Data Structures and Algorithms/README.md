@@ -10,8 +10,7 @@
 ![Status](https://img.shields.io/badge/status-protótipo-orange)
 ![FIAP](https://img.shields.io/badge/FIAP-Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-ED145B)
 
-[📄 Relatório Técnico](./Relat%C3%B3rio%20T%C3%A9cnico%20%E2%80%94%20ConectaUrb.pdf) ·
-[🔀 Diagrama de Atividades](https://github.com/thvdora/fiap-labs-2026/tree/5402fb686c8de5b47270a91de2f87d14ea0c246f/Global%20Solution/Data%20Structures%20and%20Algorithms/Diagramas) ·
+[📄 Relatório Técnico](https://github.com/thvdora/fiap-labs-2026/blob/e9fde0f6d57e518e3b5d556ee265648357dd7c74/Global%20Solution/Data%20Structures%20and%20Algorithms/Relat%C3%B3rios/Relat%C3%B3rio_T%C3%A9cnico_ConectaUrb.pdf) ·
 [🎬 Vídeo Pitch](https://conectaurb-city-story.lovable.app/#projeto)
 
 </div>
