@@ -9,9 +9,6 @@
 ![Dados](https://img.shields.io/badge/Dados-100%25%20simulados-2EA44F?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Global%20Solution-2026.2-F59E0B?style=for-the-badge)
 
-**Disciplina:** Modelagem Matemática e Computacional · **Curso:** Ciência da Computação (1CCPA)
-**Autora:** Isadora Soares Couto · **RM:** 576852
-
 </div>
 
 ---
