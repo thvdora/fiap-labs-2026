@@ -11,7 +11,7 @@
 ![Registros](https://img.shields.io/badge/registros-26.565-success)
 ![FIAP](https://img.shields.io/badge/FIAP-Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-ED145B)
 
-[📄 Relatório Estatístico completo](./Relatorio%20Estatistico%20FAANG.pdf)
+[📄 Relatório Estatístico completo](https://github.com/thvdora/fiap-labs-2026/blob/9f78c855ca5092472d7ac00f8878b4abcbc0e40c/Global%20Solution/Machine%20Learning/Relatorio%20Estatistico%20FAANG.pdf)
 
 </div>
 
