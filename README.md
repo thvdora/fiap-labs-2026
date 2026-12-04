@@ -63,17 +63,6 @@ Desafio semestral em que os alunos desenvolvem propostas de solução para um te
 
 </details>
 
-## 🛠️ Tecnologias e ferramentas
-
-As tecnologias utilizadas variam conforme a disciplina e o projeto. Entre as que fazem parte dos meus estudos estão:
-
-| Área | Tecnologias e ferramentas |
-|---|---|
-| **Linguagens** | Python · C++ |
-| **Inteligência Artificial** | Machine Learning · Engenharia de Prompts |
-| **Cloud** | Amazon Web Services (AWS) |
-| **Desenvolvimento** | Git · GitHub · VS Code |
-
 ## 📎 Observações
 
 Algumas atividades são realizadas diretamente em sala de aula, nos computadores da faculdade. Por isso, os diretórios **Computer Organization and Architecture** e **Computer Science** podem ser atualizados gradualmente, conforme os arquivos forem organizados e adicionados ao repositório.
