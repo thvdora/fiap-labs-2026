@@ -70,10 +70,3 @@ Algumas atividades são realizadas diretamente em sala de aula, nos computadores
 ---
 
 <div align="center">
-
-### 👩‍💻 Autora
-
-**Isadora Soares Couto**  
-Ciência da Computação · FIAP · 2026
-
-</div>
