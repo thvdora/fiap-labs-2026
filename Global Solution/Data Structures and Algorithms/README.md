@@ -36,39 +36,6 @@ O **ConectaUrb** reúne todas as ocorrências em um só lugar. Cada registro tem
 
 ---
 
-## 🖥️ Demonstração
-
-Saída real do programa (trecho):
-
-```text
-====================================
-      MENU OCORRÊNCIAS URBANAS
-====================================
-1 - Cadastrar ocorrência
-2 - Listar todas as ocorrências
-3 - Buscar por categoria
-4 - Buscar por região
-5 - Estatísticas
-0 - Sair
-Escolha uma opção: 5
-
-===== TOTAL DE OCORRÊNCIAS =====
-Total de registros cadastrados: 4
-================================
-
-===== OCORRÊNCIAS POR CATEGORIA =====
-Buraco: 3
-Iluminação: 1
-====================================
-
-===== OCORRÊNCIAS POR REGIÃO =====
-Centro: 2
-Vila Nova: 2
-==================================
-```
-
----
-
 ## 🔀 Fluxo do programa
 
 ```mermaid
@@ -89,32 +56,6 @@ flowchart TD
     J -- 10 --> C
     J -- 0 --> Z
 ```
-
----
-
-## 🧱 Estrutura de dados
-
-```cpp
-struct Ocorrencia {
-    string categoria;   // tipo da ocorrência
-    string regiao;      // onde foi registrada
-};
-
-vector<Ocorrencia> listaDeOcorrencias;   // vetor dinâmico em memória
-```
-
-> ⚠️ Os dados ficam **apenas na memória**: ao encerrar o programa, os registros são perdidos.
-
-## ⚙️ Algoritmos
-
-| Função | Técnica | Detalhe |
-|---|---|---|
-| `registrarOcorrencia()` | `push_back` + ordenação | Reordena a lista a cada novo cadastro |
-| `ordenarOcorrencias()` | `std::sort` + lambda | Ordena por **categoria** e, em caso de empate, por **região** |
-| `buscarPorCategoria()` / `buscarPorRegiao()` | Busca sequencial | Percorre o vetor comparando o campo; avisa se nada for encontrado |
-| `totalCategorias()` / `totalRegioes()` | Contagem com 3 laços | `jaContabilizada` evita contar o mesmo grupo duas vezes |
-| `validarEntrada()` / `limparBuffer()` | `cin.fail` / `cin.clear` / `cin.ignore` | Impede erro ao digitar texto onde se espera número |
-| `validarRegistros()` | `empty()` | Bloqueia buscas e estatísticas quando não há dados |
 
 ---
 
@@ -143,21 +84,4 @@ Data Structures and Algorithms/
 └── Vídeo_Pitch.mp4                    # apresentação do projeto (~3 min)
 ```
 
-## 🚀 Próximos passos
-
-- [ ] Salvar os dados em arquivo ou banco de dados (persistência)
-- [ ] Criar uma interface gráfica ou web para equipes e população
-- [ ] Permitir que cidadãos registrem e acompanhem ocorrências
-
 ---
-
-## 👩‍💻 Autoria
-
-| | |
-|---|---|
-| **Aluna** | Isadora Soares Couto — RM 576852 |
-| **Disciplina** | Data Structures and Algorithms |
-| **Curso** | Ciência da Computação — FIAP |
-| **Professor** | Daniel Couto |
-| **Entrega** | 19/11 |
-| **GitHub** | [@thvdora](https://github.com/thvdora) |
